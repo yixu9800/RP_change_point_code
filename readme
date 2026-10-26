@@ -17,6 +17,6 @@ weightedcusum_asymp_distr_N10000_reps100000.rds
     Contains the simulated limiting distributions used for the weighted CUSUM tests.
     
 examples.R
-    Provide example code to apply the proposed method to an input data matrix.
+    Provides example code to apply the proposed method to an input data matrix.
 
 
