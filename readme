@@ -1,22 +1,20 @@
 
-This folder contains the R code used for the simulation study in the manuscript:
+This folder contains the R code used for the simulation in the manuscript:
 
 "Change point analysis of high-dimensional data using random projections."
 
 
 main_simulation.R
-    Generates the simulation datasets, runs the simulation study, and save results.
+    Generates the simulation datasets, runs the simulation, and saves results.
 
 RP_method.R
-    Contains functions for the proposed method, including random projection generation, univariate change-point tests,
-    and p-value combination methods.
+    Contains functions for the proposed method, including random projection generation, univariate change-point tests, and p-value combination methods.
 
 data_gen_function.R
     Contains functions for generating the simulation data.
 
 weightedcusum_asymp_distr_N10000_reps100000.rds
-    Contains the simulated limiting distributions used for the weighted
-    CUSUM tests.
+    Contains the simulated limiting distributions used for the weighted CUSUM tests.
     
 examples.R
     Provide example code to apply the proposed method to an input data matrix.
