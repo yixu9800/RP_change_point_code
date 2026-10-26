@@ -1,4 +1,3 @@
-rm(list=ls())
 
 source('data_gen_function.R')
 source('RP_method.R')
@@ -18,8 +17,9 @@ m_list = c(1, 5, 20)
 
 AuesimInfo=list(n=50, nsim=1000, nbasis=21, Sigma=NULL, basis=NULL, m=NULL, theta=0.25)
 
-
+####################################
 ## Generate the datasets and save ##
+####################################
 
 for (sigma_name in names(Sigma_list)) {
   AuesimInfo$Sigma <- Sigma_list[[sigma_name]]
@@ -47,8 +47,9 @@ for (sigma_name in names(Sigma_list)) {
   }}
 
 
-
+#####################
 ## run simulations ##
+#####################
 
 CPtest_names=c("CUSUM","DE","HR","HS","WeightedCUSUM_T0","WeightedCUSUM_T_0.5","WeightedCUSUM_T_0.25","WeightedCUSUM_T_logT")
 Combmethod_names=c("Bonf","BH","HMP","CCT")
@@ -102,9 +103,9 @@ for (use_kernel_var in use_kernel_var_vals){for (Combmethodname in Combmethod_na
 
 
 
-########################################################################
-######## repeat RP methods #############################################
-########################################################################
+#######################
+## repeat RP methods ##
+#######################
 
 CPtest_names=c("CUSUM")
 Combmethod_names=c("Bonf","BH")
