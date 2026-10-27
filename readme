@@ -16,7 +16,11 @@ data_gen_function.R
 weightedcusum_asymp_distr_N10000_reps100000.rds
     Contains the simulated limiting distributions used for the weighted CUSUM tests.
     
-examples.R
+temp_data_Examples.R
     Provides example code to apply the proposed method to an input data matrix.
 
-
+temp_data:
+    This folder contains the processed daily temperature data used in the empirical application.
+    For each climate station, the data are organized into:
+    an n x p temperature matrix, where n is the number of years for the station, and p is the number of days within a year,
+    and corresponding years.
