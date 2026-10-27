@@ -1,1 +1,9 @@
+temp_data:
+
+This folder contains the processed daily temperature data used in the empirical application.
+
+For each climate station, the data are organized into:
+
+an n x p temperature matrix, where n is the number of years for the station, and p is the number of days within a year,
+and corresponding years.
 
