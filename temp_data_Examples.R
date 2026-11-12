@@ -17,14 +17,6 @@ diff_temp_matrix=apply(temp_matrix, 2, diff)
 
 temp_matrix=diff_temp_matrix
 
-#### detrended ###########
-#temp_matrix_detrend = apply(
-#  temp_matrix,
-#  2,
-#  function(x) residuals(lm(x ~ years))
-#)
-#temp_matrix=temp_matrix_detrend
-
 #######################
 ## Repeat RP methods ##
 #######################
